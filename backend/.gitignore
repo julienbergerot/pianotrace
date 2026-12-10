@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+# vidéos téléchargées (on garde la démo)
+data/*
+!data/demo-fur-elise/

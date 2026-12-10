@@ -1,0 +1,2193 @@
+{
+  "version": 1,
+  "title": "Für Elise",
+  "composer": "Ludwig van Beethoven",
+  "bpm": 78.9,
+  "timeSignature": [
+    3,
+    8
+  ],
+  "keySignature": "C",
+  "duration": 34.58,
+  "measures": [
+    {
+      "number": 0,
+      "start": 0.0,
+      "end": 0.38,
+      "startBeat": 0.0,
+      "endBeat": 0.5
+    },
+    {
+      "number": 1,
+      "start": 0.38,
+      "end": 1.52,
+      "startBeat": 0.5,
+      "endBeat": 2.0
+    },
+    {
+      "number": 2,
+      "start": 1.52,
+      "end": 2.66,
+      "startBeat": 2.0,
+      "endBeat": 3.5
+    },
+    {
+      "number": 3,
+      "start": 2.66,
+      "end": 3.8,
+      "startBeat": 3.5,
+      "endBeat": 5.0
+    },
+    {
+      "number": 4,
+      "start": 3.8,
+      "end": 4.94,
+      "startBeat": 5.0,
+      "endBeat": 6.5
+    },
+    {
+      "number": 5,
+      "start": 4.94,
+      "end": 6.08,
+      "startBeat": 6.5,
+      "endBeat": 8.0
+    },
+    {
+      "number": 6,
+      "start": 6.08,
+      "end": 7.22,
+      "startBeat": 8.0,
+      "endBeat": 9.5
+    },
+    {
+      "number": 7,
+      "start": 7.22,
+      "end": 8.36,
+      "startBeat": 9.5,
+      "endBeat": 11.0
+    },
+    {
+      "number": 8,
+      "start": 8.36,
+      "end": 9.5,
+      "startBeat": 11.0,
+      "endBeat": 12.5
+    },
+    {
+      "number": 9,
+      "start": 9.5,
+      "end": 10.64,
+      "startBeat": 12.5,
+      "endBeat": 14.0
+    },
+    {
+      "number": 10,
+      "start": 10.64,
+      "end": 11.78,
+      "startBeat": 14.0,
+      "endBeat": 15.5
+    },
+    {
+      "number": 11,
+      "start": 11.78,
+      "end": 12.92,
+      "startBeat": 15.5,
+      "endBeat": 17.0
+    },
+    {
+      "number": 12,
+      "start": 12.92,
+      "end": 14.06,
+      "startBeat": 17.0,
+      "endBeat": 18.5
+    },
+    {
+      "number": 13,
+      "start": 14.06,
+      "end": 15.2,
+      "startBeat": 18.5,
+      "endBeat": 20.0
+    },
+    {
+      "number": 14,
+      "start": 15.2,
+      "end": 16.34,
+      "startBeat": 20.0,
+      "endBeat": 21.5
+    },
+    {
+      "number": 15,
+      "start": 16.34,
+      "end": 17.48,
+      "startBeat": 21.5,
+      "endBeat": 23.0
+    },
+    {
+      "number": 16,
+      "start": 17.48,
+      "end": 18.62,
+      "startBeat": 23.0,
+      "endBeat": 24.5
+    },
+    {
+      "number": 17,
+      "start": 18.62,
+      "end": 19.76,
+      "startBeat": 24.5,
+      "endBeat": 26.0
+    },
+    {
+      "number": 18,
+      "start": 19.76,
+      "end": 20.9,
+      "startBeat": 26.0,
+      "endBeat": 27.5
+    },
+    {
+      "number": 19,
+      "start": 20.9,
+      "end": 22.04,
+      "startBeat": 27.5,
+      "endBeat": 29.0
+    },
+    {
+      "number": 20,
+      "start": 22.04,
+      "end": 23.18,
+      "startBeat": 29.0,
+      "endBeat": 30.5
+    },
+    {
+      "number": 21,
+      "start": 23.18,
+      "end": 24.32,
+      "startBeat": 30.5,
+      "endBeat": 32.0
+    },
+    {
+      "number": 22,
+      "start": 24.32,
+      "end": 25.46,
+      "startBeat": 32.0,
+      "endBeat": 33.5
+    },
+    {
+      "number": 23,
+      "start": 25.46,
+      "end": 26.6,
+      "startBeat": 33.5,
+      "endBeat": 35.0
+    },
+    {
+      "number": 24,
+      "start": 26.6,
+      "end": 27.74,
+      "startBeat": 35.0,
+      "endBeat": 36.5
+    },
+    {
+      "number": 25,
+      "start": 27.74,
+      "end": 28.88,
+      "startBeat": 36.5,
+      "endBeat": 38.0
+    },
+    {
+      "number": 26,
+      "start": 28.88,
+      "end": 30.02,
+      "startBeat": 38.0,
+      "endBeat": 39.5
+    },
+    {
+      "number": 27,
+      "start": 30.02,
+      "end": 31.16,
+      "startBeat": 39.5,
+      "endBeat": 41.0
+    },
+    {
+      "number": 28,
+      "start": 31.16,
+      "end": 32.3,
+      "startBeat": 41.0,
+      "endBeat": 42.5
+    },
+    {
+      "number": 29,
+      "start": 32.3,
+      "end": 33.44,
+      "startBeat": 42.5,
+      "endBeat": 44.0
+    },
+    {
+      "number": 30,
+      "start": 33.44,
+      "end": 34.58,
+      "startBeat": 44.0,
+      "endBeat": 45.5
+    }
+  ],
+  "notes": [
+    {
+      "midi": 76,
+      "start": 0.0,
+      "end": 0.18,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 0.0,
+      "beats": 0.25,
+      "id": 0
+    },
+    {
+      "midi": 75,
+      "start": 0.19,
+      "end": 0.37,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 0.25,
+      "beats": 0.25,
+      "id": 1
+    },
+    {
+      "midi": 76,
+      "start": 0.38,
+      "end": 0.56,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 0.5,
+      "beats": 0.25,
+      "id": 2
+    },
+    {
+      "midi": 75,
+      "start": 0.57,
+      "end": 0.75,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 0.75,
+      "beats": 0.25,
+      "id": 3
+    },
+    {
+      "midi": 76,
+      "start": 0.76,
+      "end": 0.94,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 1.0,
+      "beats": 0.25,
+      "id": 4
+    },
+    {
+      "midi": 71,
+      "start": 0.95,
+      "end": 1.13,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 1.25,
+      "beats": 0.25,
+      "id": 5
+    },
+    {
+      "midi": 74,
+      "start": 1.14,
+      "end": 1.32,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 1.5,
+      "beats": 0.25,
+      "id": 6
+    },
+    {
+      "midi": 72,
+      "start": 1.33,
+      "end": 1.51,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 1.75,
+      "beats": 0.25,
+      "id": 7
+    },
+    {
+      "midi": 45,
+      "start": 1.52,
+      "end": 2.65,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 2.0,
+      "beats": 0.25,
+      "id": 8
+    },
+    {
+      "midi": 69,
+      "start": 1.52,
+      "end": 1.89,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 2.0,
+      "beats": 0.5,
+      "id": 9
+    },
+    {
+      "midi": 52,
+      "start": 1.71,
+      "end": 2.65,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 2.25,
+      "beats": 0.25,
+      "id": 10
+    },
+    {
+      "midi": 57,
+      "start": 1.9,
+      "end": 2.65,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 2.5,
+      "beats": 0.25,
+      "id": 11
+    },
+    {
+      "midi": 60,
+      "start": 2.09,
+      "end": 2.27,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 2.75,
+      "beats": 0.25,
+      "id": 12
+    },
+    {
+      "midi": 64,
+      "start": 2.28,
+      "end": 2.46,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 3.0,
+      "beats": 0.25,
+      "id": 13
+    },
+    {
+      "midi": 69,
+      "start": 2.47,
+      "end": 2.65,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 3.25,
+      "beats": 0.25,
+      "id": 14
+    },
+    {
+      "midi": 40,
+      "start": 2.66,
+      "end": 3.79,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 3.5,
+      "beats": 0.25,
+      "id": 15
+    },
+    {
+      "midi": 71,
+      "start": 2.66,
+      "end": 3.03,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 3.5,
+      "beats": 0.5,
+      "id": 16
+    },
+    {
+      "midi": 52,
+      "start": 2.85,
+      "end": 3.79,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 3.75,
+      "beats": 0.25,
+      "id": 17
+    },
+    {
+      "midi": 56,
+      "start": 3.04,
+      "end": 3.79,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 4.0,
+      "beats": 0.25,
+      "id": 18
+    },
+    {
+      "midi": 64,
+      "start": 3.23,
+      "end": 3.41,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 4.25,
+      "beats": 0.25,
+      "id": 19
+    },
+    {
+      "midi": 68,
+      "start": 3.42,
+      "end": 3.6,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 4.5,
+      "beats": 0.25,
+      "id": 20
+    },
+    {
+      "midi": 71,
+      "start": 3.61,
+      "end": 3.79,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 4.75,
+      "beats": 0.25,
+      "id": 21
+    },
+    {
+      "midi": 45,
+      "start": 3.8,
+      "end": 4.93,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 5.0,
+      "beats": 0.25,
+      "id": 22
+    },
+    {
+      "midi": 72,
+      "start": 3.8,
+      "end": 4.17,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 5.0,
+      "beats": 0.5,
+      "id": 23
+    },
+    {
+      "midi": 52,
+      "start": 3.99,
+      "end": 4.93,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 5.25,
+      "beats": 0.25,
+      "id": 24
+    },
+    {
+      "midi": 57,
+      "start": 4.18,
+      "end": 4.93,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 5.5,
+      "beats": 0.25,
+      "id": 25
+    },
+    {
+      "midi": 64,
+      "start": 4.37,
+      "end": 4.55,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 5.75,
+      "beats": 0.25,
+      "id": 26
+    },
+    {
+      "midi": 76,
+      "start": 4.56,
+      "end": 4.74,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 6.0,
+      "beats": 0.25,
+      "id": 27
+    },
+    {
+      "midi": 75,
+      "start": 4.75,
+      "end": 4.93,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 6.25,
+      "beats": 0.25,
+      "id": 28
+    },
+    {
+      "midi": 76,
+      "start": 4.94,
+      "end": 5.12,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 6.5,
+      "beats": 0.25,
+      "id": 29
+    },
+    {
+      "midi": 75,
+      "start": 5.13,
+      "end": 5.31,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 6.75,
+      "beats": 0.25,
+      "id": 30
+    },
+    {
+      "midi": 76,
+      "start": 5.32,
+      "end": 5.5,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 7.0,
+      "beats": 0.25,
+      "id": 31
+    },
+    {
+      "midi": 71,
+      "start": 5.51,
+      "end": 5.69,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 7.25,
+      "beats": 0.25,
+      "id": 32
+    },
+    {
+      "midi": 74,
+      "start": 5.7,
+      "end": 5.88,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 7.5,
+      "beats": 0.25,
+      "id": 33
+    },
+    {
+      "midi": 72,
+      "start": 5.89,
+      "end": 6.07,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 7.75,
+      "beats": 0.25,
+      "id": 34
+    },
+    {
+      "midi": 45,
+      "start": 6.08,
+      "end": 7.21,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 8.0,
+      "beats": 0.25,
+      "id": 35
+    },
+    {
+      "midi": 69,
+      "start": 6.08,
+      "end": 6.45,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 8.0,
+      "beats": 0.5,
+      "id": 36
+    },
+    {
+      "midi": 52,
+      "start": 6.27,
+      "end": 7.21,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 8.25,
+      "beats": 0.25,
+      "id": 37
+    },
+    {
+      "midi": 57,
+      "start": 6.46,
+      "end": 7.21,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 8.5,
+      "beats": 0.25,
+      "id": 38
+    },
+    {
+      "midi": 60,
+      "start": 6.65,
+      "end": 6.83,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 8.75,
+      "beats": 0.25,
+      "id": 39
+    },
+    {
+      "midi": 64,
+      "start": 6.84,
+      "end": 7.02,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 9.0,
+      "beats": 0.25,
+      "id": 40
+    },
+    {
+      "midi": 69,
+      "start": 7.03,
+      "end": 7.21,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 9.25,
+      "beats": 0.25,
+      "id": 41
+    },
+    {
+      "midi": 40,
+      "start": 7.22,
+      "end": 8.35,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 9.5,
+      "beats": 0.25,
+      "id": 42
+    },
+    {
+      "midi": 71,
+      "start": 7.22,
+      "end": 7.59,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 9.5,
+      "beats": 0.5,
+      "id": 43
+    },
+    {
+      "midi": 52,
+      "start": 7.41,
+      "end": 8.35,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 9.75,
+      "beats": 0.25,
+      "id": 44
+    },
+    {
+      "midi": 56,
+      "start": 7.6,
+      "end": 8.35,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 10.0,
+      "beats": 0.25,
+      "id": 45
+    },
+    {
+      "midi": 64,
+      "start": 7.79,
+      "end": 7.97,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 10.25,
+      "beats": 0.25,
+      "id": 46
+    },
+    {
+      "midi": 72,
+      "start": 7.98,
+      "end": 8.16,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 10.5,
+      "beats": 0.25,
+      "id": 47
+    },
+    {
+      "midi": 71,
+      "start": 8.17,
+      "end": 8.35,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 10.75,
+      "beats": 0.25,
+      "id": 48
+    },
+    {
+      "midi": 45,
+      "start": 8.36,
+      "end": 9.49,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 11.0,
+      "beats": 0.25,
+      "id": 49
+    },
+    {
+      "midi": 69,
+      "start": 8.36,
+      "end": 8.73,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 11.0,
+      "beats": 0.5,
+      "id": 50
+    },
+    {
+      "midi": 52,
+      "start": 8.55,
+      "end": 9.49,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 11.25,
+      "beats": 0.25,
+      "id": 51
+    },
+    {
+      "midi": 57,
+      "start": 8.74,
+      "end": 9.49,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 11.5,
+      "beats": 0.25,
+      "id": 52
+    },
+    {
+      "midi": 76,
+      "start": 9.12,
+      "end": 9.3,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 12.0,
+      "beats": 0.25,
+      "id": 53
+    },
+    {
+      "midi": 75,
+      "start": 9.31,
+      "end": 9.49,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 12.25,
+      "beats": 0.25,
+      "id": 54
+    },
+    {
+      "midi": 76,
+      "start": 9.5,
+      "end": 9.68,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 12.5,
+      "beats": 0.25,
+      "id": 55
+    },
+    {
+      "midi": 75,
+      "start": 9.69,
+      "end": 9.87,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 12.75,
+      "beats": 0.25,
+      "id": 56
+    },
+    {
+      "midi": 76,
+      "start": 9.88,
+      "end": 10.06,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 13.0,
+      "beats": 0.25,
+      "id": 57
+    },
+    {
+      "midi": 71,
+      "start": 10.07,
+      "end": 10.25,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 13.25,
+      "beats": 0.25,
+      "id": 58
+    },
+    {
+      "midi": 74,
+      "start": 10.26,
+      "end": 10.44,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 13.5,
+      "beats": 0.25,
+      "id": 59
+    },
+    {
+      "midi": 72,
+      "start": 10.45,
+      "end": 10.63,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 13.75,
+      "beats": 0.25,
+      "id": 60
+    },
+    {
+      "midi": 45,
+      "start": 10.64,
+      "end": 11.77,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 14.0,
+      "beats": 0.25,
+      "id": 61
+    },
+    {
+      "midi": 69,
+      "start": 10.64,
+      "end": 11.01,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 14.0,
+      "beats": 0.5,
+      "id": 62
+    },
+    {
+      "midi": 52,
+      "start": 10.83,
+      "end": 11.77,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 14.25,
+      "beats": 0.25,
+      "id": 63
+    },
+    {
+      "midi": 57,
+      "start": 11.02,
+      "end": 11.77,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 14.5,
+      "beats": 0.25,
+      "id": 64
+    },
+    {
+      "midi": 60,
+      "start": 11.21,
+      "end": 11.39,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 14.75,
+      "beats": 0.25,
+      "id": 65
+    },
+    {
+      "midi": 64,
+      "start": 11.4,
+      "end": 11.58,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 15.0,
+      "beats": 0.25,
+      "id": 66
+    },
+    {
+      "midi": 69,
+      "start": 11.59,
+      "end": 11.77,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 15.25,
+      "beats": 0.25,
+      "id": 67
+    },
+    {
+      "midi": 40,
+      "start": 11.78,
+      "end": 12.91,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 15.5,
+      "beats": 0.25,
+      "id": 68
+    },
+    {
+      "midi": 71,
+      "start": 11.78,
+      "end": 12.15,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 15.5,
+      "beats": 0.5,
+      "id": 69
+    },
+    {
+      "midi": 52,
+      "start": 11.97,
+      "end": 12.91,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 15.75,
+      "beats": 0.25,
+      "id": 70
+    },
+    {
+      "midi": 56,
+      "start": 12.16,
+      "end": 12.91,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 16.0,
+      "beats": 0.25,
+      "id": 71
+    },
+    {
+      "midi": 64,
+      "start": 12.35,
+      "end": 12.53,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 16.25,
+      "beats": 0.25,
+      "id": 72
+    },
+    {
+      "midi": 68,
+      "start": 12.54,
+      "end": 12.72,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 16.5,
+      "beats": 0.25,
+      "id": 73
+    },
+    {
+      "midi": 71,
+      "start": 12.73,
+      "end": 12.91,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 16.75,
+      "beats": 0.25,
+      "id": 74
+    },
+    {
+      "midi": 45,
+      "start": 12.92,
+      "end": 14.05,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 17.0,
+      "beats": 0.25,
+      "id": 75
+    },
+    {
+      "midi": 72,
+      "start": 12.92,
+      "end": 13.29,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 17.0,
+      "beats": 0.5,
+      "id": 76
+    },
+    {
+      "midi": 52,
+      "start": 13.11,
+      "end": 14.05,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 17.25,
+      "beats": 0.25,
+      "id": 77
+    },
+    {
+      "midi": 57,
+      "start": 13.3,
+      "end": 14.05,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 17.5,
+      "beats": 0.25,
+      "id": 78
+    },
+    {
+      "midi": 64,
+      "start": 13.49,
+      "end": 13.67,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 17.75,
+      "beats": 0.25,
+      "id": 79
+    },
+    {
+      "midi": 76,
+      "start": 13.68,
+      "end": 13.86,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 18.0,
+      "beats": 0.25,
+      "id": 80
+    },
+    {
+      "midi": 75,
+      "start": 13.87,
+      "end": 14.05,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 18.25,
+      "beats": 0.25,
+      "id": 81
+    },
+    {
+      "midi": 76,
+      "start": 14.06,
+      "end": 14.24,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 18.5,
+      "beats": 0.25,
+      "id": 82
+    },
+    {
+      "midi": 75,
+      "start": 14.25,
+      "end": 14.43,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 18.75,
+      "beats": 0.25,
+      "id": 83
+    },
+    {
+      "midi": 76,
+      "start": 14.44,
+      "end": 14.62,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 19.0,
+      "beats": 0.25,
+      "id": 84
+    },
+    {
+      "midi": 71,
+      "start": 14.63,
+      "end": 14.81,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 19.25,
+      "beats": 0.25,
+      "id": 85
+    },
+    {
+      "midi": 74,
+      "start": 14.82,
+      "end": 15.0,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 19.5,
+      "beats": 0.25,
+      "id": 86
+    },
+    {
+      "midi": 72,
+      "start": 15.01,
+      "end": 15.19,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 19.75,
+      "beats": 0.25,
+      "id": 87
+    },
+    {
+      "midi": 45,
+      "start": 15.2,
+      "end": 16.33,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 20.0,
+      "beats": 0.25,
+      "id": 88
+    },
+    {
+      "midi": 69,
+      "start": 15.2,
+      "end": 15.57,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 20.0,
+      "beats": 0.5,
+      "id": 89
+    },
+    {
+      "midi": 52,
+      "start": 15.39,
+      "end": 16.33,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 20.25,
+      "beats": 0.25,
+      "id": 90
+    },
+    {
+      "midi": 57,
+      "start": 15.58,
+      "end": 16.33,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 20.5,
+      "beats": 0.25,
+      "id": 91
+    },
+    {
+      "midi": 60,
+      "start": 15.77,
+      "end": 15.95,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 20.75,
+      "beats": 0.25,
+      "id": 92
+    },
+    {
+      "midi": 64,
+      "start": 15.96,
+      "end": 16.14,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 21.0,
+      "beats": 0.25,
+      "id": 93
+    },
+    {
+      "midi": 69,
+      "start": 16.15,
+      "end": 16.33,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 21.25,
+      "beats": 0.25,
+      "id": 94
+    },
+    {
+      "midi": 40,
+      "start": 16.34,
+      "end": 17.47,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 21.5,
+      "beats": 0.25,
+      "id": 95
+    },
+    {
+      "midi": 71,
+      "start": 16.34,
+      "end": 16.71,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 21.5,
+      "beats": 0.5,
+      "id": 96
+    },
+    {
+      "midi": 52,
+      "start": 16.53,
+      "end": 17.47,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 21.75,
+      "beats": 0.25,
+      "id": 97
+    },
+    {
+      "midi": 56,
+      "start": 16.72,
+      "end": 17.47,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 22.0,
+      "beats": 0.25,
+      "id": 98
+    },
+    {
+      "midi": 64,
+      "start": 16.91,
+      "end": 17.09,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 22.25,
+      "beats": 0.25,
+      "id": 99
+    },
+    {
+      "midi": 72,
+      "start": 17.1,
+      "end": 17.28,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 22.5,
+      "beats": 0.25,
+      "id": 100
+    },
+    {
+      "midi": 71,
+      "start": 17.29,
+      "end": 17.47,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 22.75,
+      "beats": 0.25,
+      "id": 101
+    },
+    {
+      "midi": 45,
+      "start": 17.48,
+      "end": 18.61,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 23.0,
+      "beats": 0.25,
+      "id": 102
+    },
+    {
+      "midi": 69,
+      "start": 17.48,
+      "end": 17.85,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 23.0,
+      "beats": 0.5,
+      "id": 103
+    },
+    {
+      "midi": 52,
+      "start": 17.67,
+      "end": 18.61,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 23.25,
+      "beats": 0.25,
+      "id": 104
+    },
+    {
+      "midi": 57,
+      "start": 17.86,
+      "end": 18.61,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 23.5,
+      "beats": 0.25,
+      "id": 105
+    },
+    {
+      "midi": 71,
+      "start": 18.05,
+      "end": 18.23,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 23.75,
+      "beats": 0.25,
+      "id": 106
+    },
+    {
+      "midi": 72,
+      "start": 18.24,
+      "end": 18.42,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 24.0,
+      "beats": 0.25,
+      "id": 107
+    },
+    {
+      "midi": 74,
+      "start": 18.43,
+      "end": 18.61,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 24.25,
+      "beats": 0.25,
+      "id": 108
+    },
+    {
+      "midi": 48,
+      "start": 18.62,
+      "end": 19.75,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 24.5,
+      "beats": 0.25,
+      "id": 109
+    },
+    {
+      "midi": 76,
+      "start": 18.62,
+      "end": 19.18,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 24.5,
+      "beats": 0.75,
+      "id": 110
+    },
+    {
+      "midi": 55,
+      "start": 18.81,
+      "end": 19.75,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 24.75,
+      "beats": 0.25,
+      "id": 111
+    },
+    {
+      "midi": 60,
+      "start": 19.0,
+      "end": 19.75,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 25.0,
+      "beats": 0.25,
+      "id": 112
+    },
+    {
+      "midi": 67,
+      "start": 19.19,
+      "end": 19.37,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 25.25,
+      "beats": 0.25,
+      "id": 113
+    },
+    {
+      "midi": 77,
+      "start": 19.38,
+      "end": 19.56,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 25.5,
+      "beats": 0.25,
+      "id": 114
+    },
+    {
+      "midi": 76,
+      "start": 19.57,
+      "end": 19.75,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 25.75,
+      "beats": 0.25,
+      "id": 115
+    },
+    {
+      "midi": 43,
+      "start": 19.76,
+      "end": 20.89,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 26.0,
+      "beats": 0.25,
+      "id": 116
+    },
+    {
+      "midi": 74,
+      "start": 19.76,
+      "end": 20.32,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 26.0,
+      "beats": 0.75,
+      "id": 117
+    },
+    {
+      "midi": 55,
+      "start": 19.95,
+      "end": 20.89,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 26.25,
+      "beats": 0.25,
+      "id": 118
+    },
+    {
+      "midi": 59,
+      "start": 20.14,
+      "end": 20.89,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 26.5,
+      "beats": 0.25,
+      "id": 119
+    },
+    {
+      "midi": 65,
+      "start": 20.33,
+      "end": 20.51,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 26.75,
+      "beats": 0.25,
+      "id": 120
+    },
+    {
+      "midi": 76,
+      "start": 20.52,
+      "end": 20.7,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 27.0,
+      "beats": 0.25,
+      "id": 121
+    },
+    {
+      "midi": 74,
+      "start": 20.71,
+      "end": 20.89,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 27.25,
+      "beats": 0.25,
+      "id": 122
+    },
+    {
+      "midi": 45,
+      "start": 20.9,
+      "end": 22.03,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 27.5,
+      "beats": 0.25,
+      "id": 123
+    },
+    {
+      "midi": 72,
+      "start": 20.9,
+      "end": 21.46,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 27.5,
+      "beats": 0.75,
+      "id": 124
+    },
+    {
+      "midi": 52,
+      "start": 21.09,
+      "end": 22.03,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 27.75,
+      "beats": 0.25,
+      "id": 125
+    },
+    {
+      "midi": 57,
+      "start": 21.28,
+      "end": 22.03,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 28.0,
+      "beats": 0.25,
+      "id": 126
+    },
+    {
+      "midi": 64,
+      "start": 21.47,
+      "end": 21.65,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 28.25,
+      "beats": 0.25,
+      "id": 127
+    },
+    {
+      "midi": 74,
+      "start": 21.66,
+      "end": 21.84,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 28.5,
+      "beats": 0.25,
+      "id": 128
+    },
+    {
+      "midi": 72,
+      "start": 21.85,
+      "end": 22.03,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 28.75,
+      "beats": 0.25,
+      "id": 129
+    },
+    {
+      "midi": 40,
+      "start": 22.04,
+      "end": 23.17,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 29.0,
+      "beats": 0.25,
+      "id": 130
+    },
+    {
+      "midi": 71,
+      "start": 22.04,
+      "end": 22.41,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 29.0,
+      "beats": 0.5,
+      "id": 131
+    },
+    {
+      "midi": 52,
+      "start": 22.23,
+      "end": 23.17,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 29.25,
+      "beats": 0.25,
+      "id": 132
+    },
+    {
+      "midi": 64,
+      "start": 22.42,
+      "end": 23.17,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 29.5,
+      "beats": 0.25,
+      "id": 133
+    },
+    {
+      "midi": 64,
+      "start": 22.61,
+      "end": 22.79,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 29.75,
+      "beats": 0.25,
+      "id": 134
+    },
+    {
+      "midi": 76,
+      "start": 22.8,
+      "end": 22.98,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 30.0,
+      "beats": 0.25,
+      "id": 135
+    },
+    {
+      "midi": 76,
+      "start": 23.37,
+      "end": 23.55,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 30.75,
+      "beats": 0.25,
+      "id": 136
+    },
+    {
+      "midi": 88,
+      "start": 23.56,
+      "end": 23.74,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 31.0,
+      "beats": 0.25,
+      "id": 137
+    },
+    {
+      "midi": 75,
+      "start": 23.94,
+      "end": 24.12,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 31.5,
+      "beats": 0.25,
+      "id": 138
+    },
+    {
+      "midi": 76,
+      "start": 24.13,
+      "end": 24.31,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 31.75,
+      "beats": 0.25,
+      "id": 139
+    },
+    {
+      "midi": 75,
+      "start": 24.51,
+      "end": 24.69,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 32.25,
+      "beats": 0.25,
+      "id": 140
+    },
+    {
+      "midi": 76,
+      "start": 24.7,
+      "end": 24.88,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 32.5,
+      "beats": 0.25,
+      "id": 141
+    },
+    {
+      "midi": 75,
+      "start": 24.89,
+      "end": 25.07,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 32.75,
+      "beats": 0.25,
+      "id": 142
+    },
+    {
+      "midi": 76,
+      "start": 25.08,
+      "end": 25.26,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 33.0,
+      "beats": 0.25,
+      "id": 143
+    },
+    {
+      "midi": 75,
+      "start": 25.27,
+      "end": 25.45,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 33.25,
+      "beats": 0.25,
+      "id": 144
+    },
+    {
+      "midi": 76,
+      "start": 25.46,
+      "end": 25.64,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 33.5,
+      "beats": 0.25,
+      "id": 145
+    },
+    {
+      "midi": 75,
+      "start": 25.65,
+      "end": 25.83,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 33.75,
+      "beats": 0.25,
+      "id": 146
+    },
+    {
+      "midi": 76,
+      "start": 25.84,
+      "end": 26.02,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 34.0,
+      "beats": 0.25,
+      "id": 147
+    },
+    {
+      "midi": 71,
+      "start": 26.03,
+      "end": 26.21,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 34.25,
+      "beats": 0.25,
+      "id": 148
+    },
+    {
+      "midi": 74,
+      "start": 26.22,
+      "end": 26.4,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 34.5,
+      "beats": 0.25,
+      "id": 149
+    },
+    {
+      "midi": 72,
+      "start": 26.41,
+      "end": 26.59,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 34.75,
+      "beats": 0.25,
+      "id": 150
+    },
+    {
+      "midi": 45,
+      "start": 26.6,
+      "end": 27.73,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 35.0,
+      "beats": 0.25,
+      "id": 151
+    },
+    {
+      "midi": 69,
+      "start": 26.6,
+      "end": 26.97,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 35.0,
+      "beats": 0.5,
+      "id": 152
+    },
+    {
+      "midi": 52,
+      "start": 26.79,
+      "end": 27.73,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 35.25,
+      "beats": 0.25,
+      "id": 153
+    },
+    {
+      "midi": 57,
+      "start": 26.98,
+      "end": 27.73,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 35.5,
+      "beats": 0.25,
+      "id": 154
+    },
+    {
+      "midi": 60,
+      "start": 27.17,
+      "end": 27.35,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 35.75,
+      "beats": 0.25,
+      "id": 155
+    },
+    {
+      "midi": 64,
+      "start": 27.36,
+      "end": 27.54,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 36.0,
+      "beats": 0.25,
+      "id": 156
+    },
+    {
+      "midi": 69,
+      "start": 27.55,
+      "end": 27.73,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 36.25,
+      "beats": 0.25,
+      "id": 157
+    },
+    {
+      "midi": 40,
+      "start": 27.74,
+      "end": 28.87,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 36.5,
+      "beats": 0.25,
+      "id": 158
+    },
+    {
+      "midi": 71,
+      "start": 27.74,
+      "end": 28.11,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 36.5,
+      "beats": 0.5,
+      "id": 159
+    },
+    {
+      "midi": 52,
+      "start": 27.93,
+      "end": 28.87,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 36.75,
+      "beats": 0.25,
+      "id": 160
+    },
+    {
+      "midi": 56,
+      "start": 28.12,
+      "end": 28.87,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 37.0,
+      "beats": 0.25,
+      "id": 161
+    },
+    {
+      "midi": 64,
+      "start": 28.31,
+      "end": 28.49,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 37.25,
+      "beats": 0.25,
+      "id": 162
+    },
+    {
+      "midi": 68,
+      "start": 28.5,
+      "end": 28.68,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 37.5,
+      "beats": 0.25,
+      "id": 163
+    },
+    {
+      "midi": 71,
+      "start": 28.69,
+      "end": 28.87,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 37.75,
+      "beats": 0.25,
+      "id": 164
+    },
+    {
+      "midi": 45,
+      "start": 28.88,
+      "end": 30.01,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 38.0,
+      "beats": 0.25,
+      "id": 165
+    },
+    {
+      "midi": 72,
+      "start": 28.88,
+      "end": 29.25,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 38.0,
+      "beats": 0.5,
+      "id": 166
+    },
+    {
+      "midi": 52,
+      "start": 29.07,
+      "end": 30.01,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 38.25,
+      "beats": 0.25,
+      "id": 167
+    },
+    {
+      "midi": 57,
+      "start": 29.26,
+      "end": 30.01,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 38.5,
+      "beats": 0.25,
+      "id": 168
+    },
+    {
+      "midi": 64,
+      "start": 29.45,
+      "end": 29.63,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 38.75,
+      "beats": 0.25,
+      "id": 169
+    },
+    {
+      "midi": 76,
+      "start": 29.64,
+      "end": 29.82,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 39.0,
+      "beats": 0.25,
+      "id": 170
+    },
+    {
+      "midi": 75,
+      "start": 29.83,
+      "end": 30.01,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 39.25,
+      "beats": 0.25,
+      "id": 171
+    },
+    {
+      "midi": 76,
+      "start": 30.02,
+      "end": 30.2,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 39.5,
+      "beats": 0.25,
+      "id": 172
+    },
+    {
+      "midi": 75,
+      "start": 30.21,
+      "end": 30.39,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 39.75,
+      "beats": 0.25,
+      "id": 173
+    },
+    {
+      "midi": 76,
+      "start": 30.4,
+      "end": 30.58,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 40.0,
+      "beats": 0.25,
+      "id": 174
+    },
+    {
+      "midi": 71,
+      "start": 30.59,
+      "end": 30.77,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 40.25,
+      "beats": 0.25,
+      "id": 175
+    },
+    {
+      "midi": 74,
+      "start": 30.78,
+      "end": 30.96,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 40.5,
+      "beats": 0.25,
+      "id": 176
+    },
+    {
+      "midi": 72,
+      "start": 30.97,
+      "end": 31.15,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 40.75,
+      "beats": 0.25,
+      "id": 177
+    },
+    {
+      "midi": 45,
+      "start": 31.16,
+      "end": 32.29,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 41.0,
+      "beats": 0.25,
+      "id": 178
+    },
+    {
+      "midi": 69,
+      "start": 31.16,
+      "end": 31.53,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 41.0,
+      "beats": 0.5,
+      "id": 179
+    },
+    {
+      "midi": 52,
+      "start": 31.35,
+      "end": 32.29,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 41.25,
+      "beats": 0.25,
+      "id": 180
+    },
+    {
+      "midi": 57,
+      "start": 31.54,
+      "end": 32.29,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 41.5,
+      "beats": 0.25,
+      "id": 181
+    },
+    {
+      "midi": 60,
+      "start": 31.73,
+      "end": 31.91,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 41.75,
+      "beats": 0.25,
+      "id": 182
+    },
+    {
+      "midi": 64,
+      "start": 31.92,
+      "end": 32.1,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 42.0,
+      "beats": 0.25,
+      "id": 183
+    },
+    {
+      "midi": 69,
+      "start": 32.11,
+      "end": 32.29,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 42.25,
+      "beats": 0.25,
+      "id": 184
+    },
+    {
+      "midi": 40,
+      "start": 32.3,
+      "end": 33.43,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 42.5,
+      "beats": 0.25,
+      "id": 185
+    },
+    {
+      "midi": 71,
+      "start": 32.3,
+      "end": 32.67,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 42.5,
+      "beats": 0.5,
+      "id": 186
+    },
+    {
+      "midi": 52,
+      "start": 32.49,
+      "end": 33.43,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 42.75,
+      "beats": 0.25,
+      "id": 187
+    },
+    {
+      "midi": 56,
+      "start": 32.68,
+      "end": 33.43,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 43.0,
+      "beats": 0.25,
+      "id": 188
+    },
+    {
+      "midi": 64,
+      "start": 32.87,
+      "end": 33.05,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 43.25,
+      "beats": 0.25,
+      "id": 189
+    },
+    {
+      "midi": 72,
+      "start": 33.06,
+      "end": 33.24,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 43.5,
+      "beats": 0.25,
+      "id": 190
+    },
+    {
+      "midi": 71,
+      "start": 33.25,
+      "end": 33.43,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 43.75,
+      "beats": 0.25,
+      "id": 191
+    },
+    {
+      "midi": 45,
+      "start": 33.44,
+      "end": 34.57,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 44.0,
+      "beats": 0.25,
+      "id": 192
+    },
+    {
+      "midi": 69,
+      "start": 33.44,
+      "end": 34.57,
+      "velocity": 0.78,
+      "hand": "right",
+      "beat": 44.0,
+      "beats": 1.5,
+      "id": 193
+    },
+    {
+      "midi": 52,
+      "start": 33.63,
+      "end": 34.57,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 44.25,
+      "beats": 0.25,
+      "id": 194
+    },
+    {
+      "midi": 57,
+      "start": 33.82,
+      "end": 34.57,
+      "velocity": 0.55,
+      "hand": "left",
+      "beat": 44.5,
+      "beats": 1.0,
+      "id": 195
+    }
+  ]
+}

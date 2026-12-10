@@ -1,0 +1,62 @@
+{
+  "error": null,
+  "steps": {
+    "download": {
+      "status": "done",
+      "progress": 1.0,
+      "message": "Démo (généré)",
+      "started_at": "2026-11-10T21:25:52+00:00",
+      "finished_at": "2026-11-10T21:25:52+00:00",
+      "error": null
+    },
+    "frames": {
+      "status": "done",
+      "progress": 1.0,
+      "message": "Démo (généré)",
+      "started_at": "2026-11-10T21:25:52+00:00",
+      "finished_at": "2026-11-10T21:25:52+00:00",
+      "error": null
+    },
+    "keyboard": {
+      "status": "done",
+      "progress": 1.0,
+      "message": "Démo (généré)",
+      "started_at": "2026-11-10T21:25:52+00:00",
+      "finished_at": "2026-11-10T21:25:52+00:00",
+      "error": null
+    },
+    "notes": {
+      "status": "done",
+      "progress": 1.0,
+      "message": "Démo (généré)",
+      "started_at": "2026-11-10T21:25:52+00:00",
+      "finished_at": "2026-11-10T21:25:52+00:00",
+      "error": null
+    },
+    "rhythm": {
+      "status": "done",
+      "progress": 1.0,
+      "message": "Démo (généré)",
+      "started_at": "2026-11-10T21:25:52+00:00",
+      "finished_at": "2026-11-10T21:25:52+00:00",
+      "error": null
+    },
+    "hands": {
+      "status": "done",
+      "progress": 1.0,
+      "message": "Démo (généré)",
+      "started_at": "2026-11-10T21:25:52+00:00",
+      "finished_at": "2026-11-10T21:25:52+00:00",
+      "error": null
+    },
+    "score": {
+      "status": "done",
+      "progress": 1.0,
+      "message": "Démo (généré)",
+      "started_at": "2026-11-10T21:25:52+00:00",
+      "finished_at": "2026-11-10T21:25:52+00:00",
+      "error": null
+    }
+  },
+  "updated_at": "2026-11-10T21:25:52+00:00"
+}
