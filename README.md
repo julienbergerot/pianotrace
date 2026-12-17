@@ -1,6 +1,24 @@
 # PianoTrace
 
-Transformer un tutoriel piano YouTube (« notes qui tombent ») en partition interactive.
+> Transformer un tutoriel piano YouTube (« notes qui tombent ») en partition interactive, pour apprendre un morceau à son rythme.
+
+<!-- Capture d'écran : déposer l'image dans docs/ puis décommenter
+![PianoTrace](docs/screenshot.png)
+-->
+
+## En bref
+
+- **Un lien YouTube suffit** : la vidéo est analysée image par image et transcrite en partition (notes, main gauche / main droite, tempo, mesures).
+- **Vision par ordinateur sans modèle entraîné** : détection du clavier et des touches noires, détection des touches enfoncées, séparation des mains par k-means sur la teinte, quantification rythmique.
+- **Lecteur interactif** joué avec de vrais échantillons de piano (Salamander Grand Piano).
+- **Pipeline en étapes reprenables**, sans base de données : chaque étape écrit ses fichiers et peut être relancée seule.
+- **Déploiement léger** : frontend sur Vercel, backend sur mon PC derrière un tunnel Cloudflare, accès protégé par mot de passe.
+
+**Stack** : Python · FastAPI · OpenCV · NumPy · uv — Next.js · TypeScript · Tailwind · shadcn/ui
+
+---
+
+## Architecture
 
 ```
 backend/   FastAPI + uv   — pipeline de transcription, un dossier par vidéo (pas de BDD)
