@@ -102,15 +102,19 @@ Le lecteur joue de vrais échantillons de piano : **Salamander Grand Piano V3** 
 Le navigateur n'appelle jamais le backend directement : Next relaie `/api/*` vers `BACKEND_URL`
 (`frontend/next.config.ts`). Le cookie de session est donc sur le domaine du site, et il n'y a pas de CORS.
 
-**Backend (sur ton PC)**
+**Backend (sur ton PC), exposé par ngrok**
+
+Une fois : créer un compte ngrok gratuit, réserver le domaine statique offert
+(`xxx.ngrok-free.app`), puis `ngrok config add-authtoken <token>`. Ensuite :
 
 ```powershell
 cd backend
-$env:PIANOTRACE_PASSWORD = "le-mot-de-passe-des-amis"
-uv run uvicorn app.main:app --port 8000
-# dans un autre terminal : tunnel public vers le port 8000
-cloudflared tunnel run pianotrace        # tunnel nommé -> URL stable (ex. https://piano.mondomaine.fr)
+.\serve.ps1 -Domain xxx.ngrok-free.app -Password "le-mot-de-passe-des-amis"
 ```
+
+Le script lance le backend dans une autre fenêtre et ouvre le tunnel. `frontend/src/proxy.ts`
+ajoute l'en-tête `ngrok-skip-browser-warning` aux appels `/api/*` relayés : sans lui, ngrok
+gratuit répondrait par sa page d'avertissement HTML au lieu de l'API.
 
 | Variable backend           | Rôle                                                            |
 |----------------------------|-----------------------------------------------------------------|
@@ -124,12 +128,12 @@ Changer le mot de passe déconnecte tout le monde.
 
 | Variable Vercel              | Exemple                          |
 |------------------------------|----------------------------------|
-| `BACKEND_URL`                | `https://piano.mondomaine.fr`    |
+| `BACKEND_URL`                | `https://xxx.ngrok-free.app`     |
 | `NEXT_PUBLIC_OWNER_NAME`     | `Juline`                         |
 | `NEXT_PUBLIC_OWNER_CONTACT`  | `mailto:…` ou `https://wa.me/…`  |
 
 Les rewrites sont figés au build : si l'URL du tunnel change, il faut redéployer.
-D'où l'intérêt d'un tunnel nommé plutôt qu'un tunnel rapide `trycloudflare.com`, dont l'URL change à chaque lancement.
+D'où l'intérêt du domaine statique ngrok, qui ne change pas d'un lancement à l'autre.
 
 Quand le PC est éteint, le site affiche « Le piano est fermé pour l'instant » avec le bouton de contact.
 Il se rouvre tout seul dès que le backend répond à nouveau.
