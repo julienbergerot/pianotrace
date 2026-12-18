@@ -2,6 +2,8 @@
 
 > Transformer un tutoriel piano YouTube (« notes qui tombent ») en partition interactive, pour apprendre un morceau à son rythme.
 
+**🎹 [pianotrace.vercel.app](https://pianotrace.vercel.app)** — accès sur mot de passe, quand le backend tourne sur mon PC.
+
 <!-- Capture d'écran : déposer l'image dans docs/ puis décommenter
 ![PianoTrace](docs/screenshot.png)
 -->
